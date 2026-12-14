@@ -12,7 +12,6 @@ const port = process.env.PORT || 3000;
 
 const mongodb = require('mongodb');
 
-console.log('Mongodb url:', process.env.MONGODB_URI);
 mongodb.MongoClient.connect(process.env.MONGODB_URI, { useNewUrlParser: true, useUnifiedTopology: true }, function (err, database) {
   console.log('trying to connect to the database');
   if (err) {
